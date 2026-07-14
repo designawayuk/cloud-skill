@@ -1,0 +1,13 @@
+{
+  "name": "cloud-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable, evidence-informed well-being coaching skills used by Pip.",
+  "scripts": {
+    "build": "node scripts/catalog.mjs",
+    "check": "node scripts/catalog.mjs --check",
+    "release": "node scripts/release.mjs"
+  },
+  "license": "CC-BY-4.0"
+}
